@@ -20,6 +20,12 @@ This is the documentation for **developers** working with document clustering mo
 1. Input the text in the text area
 1. Click on **Get Cluster Label** button
 
+## Clustering results visualization
+* After creating & run the pipeline, the user will be automatically redirected to the visualization page;
+
+or
+* Click on **Cluster Visualization** tab and select the pipeline to view
+
 ## Example training pipelines
 #### Spark KMeans
 * Word2Vec: `localhost:9000/spark/kmeans/example1`
